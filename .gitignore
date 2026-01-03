@@ -1,0 +1,9 @@
+# Ignore Python virtual environment
+ailab/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
